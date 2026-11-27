@@ -1,5 +1,6 @@
 import BackNav from "@/components/ui/BackNav/BackNav";
 import HeaderText from "@/components/ui/HeaderText/HeaderText";
+import CreateRoomForm from "@/features/components/CreateRoomForm/CreateRoomForm";
 import RoomIntroCard from "@/features/meal-picker/components/RoomIntroCard/RoomIntroCard";
 
 export default function CreateRoomPage() {
@@ -15,6 +16,7 @@ export default function CreateRoomPage() {
           subHeader="Bring your people. Everyone adds a craving, and the wheel takes it from there."
         />
         <RoomIntroCard />
+        <CreateRoomForm />
       </div>
     </>
   );
