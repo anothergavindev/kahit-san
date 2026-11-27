@@ -5,6 +5,7 @@ import HeaderText from "@/components/ui/HeaderText/HeaderText";
 import MealPicker from "@/features/meal-picker/components/MealPicker";
 import { Typography } from "antd";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 import Button from "@/components/ui/Button/Button";
 import TextField from "@/components/ui/Input/TextField";
 import Divider from "@/components/ui/Divider/Divider";
@@ -12,6 +13,7 @@ import Footer from "@/components/ui/Footer/Footer";
 
 export default function Home() {
   const { Text } = Typography;
+  const router = useRouter();
 
   return (
     <>
@@ -30,7 +32,7 @@ export default function Home() {
 
         <Button
           icon={<Image src="/icons/plus.svg" alt="" width={16} height={16} />}
-          onClick={() => {}}
+          onClick={() => router.push("/create-room")}
           label="Create a room"
         />
 

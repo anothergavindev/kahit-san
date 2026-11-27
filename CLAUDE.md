@@ -67,8 +67,9 @@ Components:
 - Functional components only
 - Keep components files short
 - Filename Use PascalCase naming convention
-- Add a index.tsx when referencing to the directory of the component
+- Don't use the barrel import architecture
 - Component props use camelCase or use PascalCase if the prop value is a React component
+- Avoid using native elements, be sure to check if a component exists so we can reuse it.
 
 Patterns:
 
