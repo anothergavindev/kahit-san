@@ -3,12 +3,21 @@ import { ReactNode } from "react";
 
 interface ButtonProps {
   icon?: ReactNode;
-  onClick: () => void;
+  onClick?: () => void;
   label: string;
   type?: "primary" | "outline";
+  loading?: boolean;
+  htmlType?: "button" | "submit";
 }
 
-function Button({ icon, onClick, label, type = "primary" }: ButtonProps) {
+function Button({
+  icon,
+  onClick,
+  label,
+  type = "primary",
+  loading = false,
+  htmlType = "button",
+}: ButtonProps) {
   const { Text } = Typography;
   const isOutline = type === "outline";
 
@@ -21,6 +30,9 @@ function Button({ icon, onClick, label, type = "primary" }: ButtonProps) {
           ? "h-14 rounded-2xl border-[#E9E3D9] bg-white"
           : "h-14 rounded-2xl bg-[#D94C35]"
       }
+      htmlType={htmlType}
+      loading={loading}
+      disabled={loading}
       onClick={onClick}
     >
       {icon}
